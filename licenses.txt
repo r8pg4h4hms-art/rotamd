@@ -1,0 +1,9 @@
+RotaMD includes these free, open-source components, unmodified:
+
+OR-Tools CP-SAT (Google), via cpsat-js      Apache License 2.0     https://github.com/google/or-tools
+Pyodide                                     MPL 2.0                https://github.com/pyodide/pyodide
+Python and its standard library             PSF License            https://www.python.org
+openpyxl, et_xmlfile                        MIT                    https://foss.heptapod.net/openpyxl
+ReportLab                                   BSD                    https://www.reportlab.com
+React, TanStack Query, Tailwind CSS         MIT                    https://react.dev
+Figtree, Cormorant Garamond (fonts)         SIL Open Font License  https://fontsource.org
